@@ -16,7 +16,7 @@
 ## Sobre mí
 - 💻 Desarrollo software en **Neumática Fromi** y doy soporte técnico
 - 🎓 Licenciado en Informática Administrativa (UAEMéx)
-- 🌎 Trabajé de temporada en Canadá, en inglés
+- Desarrollador de software · West Coast Amusements (Canadá) Primavera 2026 Desarrollé el software de cobro de la empresa
 
 ## Tecnologías
 <p>
